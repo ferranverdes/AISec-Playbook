@@ -71,7 +71,7 @@ Controls should be applied proportionally to the system's risk level, access to 
 
 # The Playbook
 
-<h2 id="data">1. Data Security</h2>
+<h2 id="data">Data Security</h2>
 
 AI systems depend on the quality, integrity, legality, and protection of their data. Weaknesses introduced during ingestion, labeling, preparation, or storage can propagate through training, evaluation, retrieval, and inference.
 
@@ -100,7 +100,7 @@ AI systems depend on the quality, integrity, legality, and protection of their d
 | 1.21 | Dataset Monitoring & Logging | 2 | Continuously monitor datasets for unexpected changes in size, schema, source composition, distribution, freshness, and permissions. Log access and modifications for traceability and forensic review. | <span style="color: orange">Medium</span> | NIST AI RMF, NIST SP 800-53 |
 | 1.22 | Retention & Deletion Policy | 1 | Define retention periods and secure deletion requirements for raw data, labels, prompts, logs, embeddings, and backups. | <span style="color: green">Easy</span> | NIST Privacy Framework, ISO/IEC 27701 |
 
-<h2 id="model">2. Model Security and Evaluation</h2>
+<h2 id="model">Model Security and Evaluation</h2>
 
 AI models must be protected throughout development, training, fine-tuning, evaluation, storage, release, and retirement. Model security includes not only weight files and checkpoints, but also prompts, configurations, adapters, safety policies, evaluation harnesses, and supporting registries.
 
@@ -130,7 +130,7 @@ AI models must be protected throughout development, training, fine-tuning, evalu
 | 2.22 | Evaluation Metrics and Thresholds | 1 | Define release thresholds appropriate to the use case, such as accuracy, precision, recall, calibration, refusal quality, groundedness, latency, cost, and safety violation rate. Avoid relying on one metric alone. | <span style="color: orange">Medium</span> | NIST AI RMF, ISO/IEC 23894 |
 | 2.23 | Model Documentation | 1 | Maintain model cards or equivalent records covering intended use, limitations, data sources, known risks, evaluation results, approvals, and rollback conditions. | <span style="color: green">Easy</span> | ISO/IEC 42001, NIST AI RMF |
 
-<h2 id="rag">3. RAG, Agent, and Tooling Security</h2>
+<h2 id="rag">RAG, Agent, and Tooling Security</h2>
 
 RAG and agentic systems expand the attack surface by introducing external knowledge sources, vector stores, connectors, file ingestion, and tools capable of taking actions. These components require controls beyond standard model and API security.
 
@@ -151,7 +151,7 @@ RAG and agentic systems expand the attack surface by introducing external knowle
 | 3.13 | Session and Context Isolation | 1 | Isolate retrieval context, conversation memory, and tenant-specific data to prevent cross-user contamination or unauthorized data exposure. | <span style="color: orange">Medium</span> | ISO/IEC 27001, NIST SP 800-53 |
 | 3.14 | Source Freshness and Staleness Control | 2 | Define freshness requirements for dynamic sources and clearly mark when retrieved evidence may be outdated, incomplete, or low-confidence. | <span style="color: orange">Medium</span> | NIST AI RMF |
 
-<h2 id="appsec">4. Runtime and Application Security</h2>
+<h2 id="appsec">Runtime and Application Security</h2>
 
 After deployment, the model and application layer must be protected from malicious inputs, unauthorized access, unsafe outputs, abuse of APIs, and unintended behavior.
 
@@ -178,7 +178,7 @@ After deployment, the model and application layer must be protected from malicio
 | 4.19 | Audit Traceability | 2 | Maintain request traces linked to users, keys, sessions, connectors, models, and endpoints. | <span style="color: orange">Medium</span> | ISO/IEC 27001, NIST SP 800-53 |
 | 4.20 | Guardrail Taxonomy | 1 | Implement layered input, output, context, tool/function, and RAG guardrails rather than relying on a single moderation check. | <span style="color: orange">Medium</span> | NIST AI RMF, OWASP LLM Top 10 |
 
-<h2 id="cicd">5. Pipeline, CI/CD, and Environment Security</h2>
+<h2 id="cicd">Pipeline, CI/CD, and Environment Security</h2>
 
 AI systems depend on development environments, repositories, build pipelines, deployment infrastructure, and supply chains. If these are not secured, attackers can alter code, training scripts, datasets, prompts, or model artifacts before production.
 
@@ -206,7 +206,7 @@ AI systems depend on development environments, repositories, build pipelines, de
 | 5.20 | Secure Configuration Management | 1 | Store configuration in version-controlled, protected repositories and track who changed what, when, and why. | <span style="color: orange">Medium</span> | SSDF, ISO/IEC 27001 |
 | 5.21 | Release Gating | 1 | Block production release when critical security tests, golden-dataset checks, integrity checks, or approval requirements fail. | <span style="color: orange">Medium</span> | SSDF, NIST AI RMF |
 
-<h2 id="org">6. Organizational Controls and Governance</h2>
+<h2 id="org">Organizational Controls and Governance</h2>
 
 AI security is not only technical. Organizations must define policy, accountability, risk management, oversight, and review processes so that controls are consistently applied and evidenced.
 
@@ -235,7 +235,7 @@ AI security is not only technical. Organizations must define policy, accountabil
 | 6.21 | Ethics and Safety Review | 2 | Review AI systems for ethical, legal, societal, and safety risks before and during operation. | <span style="color: orange">Medium</span> | ISO/IEC 23894, NIST AI RMF |
 | 6.22 | Approval Model for High-Risk Changes | 2 | Use one-person or multi-party approval depending on risk; high-impact model releases and policy exceptions should not rely on a single operator. | <span style="color: orange">Medium</span> | ISO/IEC 27001, SSDF |
 
-<h2 id="ops">7. Monitoring, Validation, and Incident Response</h2>
+<h2 id="ops">Monitoring, Validation, and Incident Response</h2>
 
 AI systems require continuous monitoring because data changes, prompts change, retrieval sources change, models drift, and attacks evolve. Monitoring must cover data, models, pipelines, runtime behavior, retrieval, and tools.
 
@@ -265,7 +265,7 @@ AI systems require continuous monitoring because data changes, prompts change, r
 | 7.22 | Incident Investigation and Evidence Preservation | 2 | Preserve logs, prompts, retrieved documents, model versions, hashes, and approvals needed to identify root cause and support legal or audit needs. | <span style="color: orange">Medium</span> | NIST SP 800-61, NIST SP 800-53 |
 | 7.23 | Continuous Security Review | 2 | Regularly review the system, threat model, monitoring coverage, and control effectiveness as data, models, tools, and attack techniques evolve. | <span style="color: orange">Medium</span> | ISO/IEC 42001, NIST AI RMF |
 
-<h2 id="compliance">8. Compliance and Security Framework Reference Material</h2>
+<h2 id="compliance">Compliance and Security Framework Reference Material</h2>
 
 Although this playbook is designed for practical use, many organizations must also align with formal security, privacy, and governance frameworks. Because AI systems combine software, data, infrastructure, machine learning, and organizational oversight, no single framework fully covers every control. As a result, a multi-framework approach is usually necessary.
 
